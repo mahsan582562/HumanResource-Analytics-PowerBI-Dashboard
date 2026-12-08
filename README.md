@@ -64,7 +64,7 @@ A high-level view of workforce composition and key HR indicators.
 - Attrition by department
 - Monthly income by department
 
-![Executive Overview](screenshots/ececutive_overview.png)
+![Executive Overview](executive_overview (1).png)
 
 ### 2. Workforce Analysis
 
