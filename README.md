@@ -1,310 +1,304 @@
-# HumanResource-Analytics-PowerBI-Dashboard
-📌 Project Overview
-This project presents an interactive Human Resources Analytics Dashboard developed in Microsoft Power BI to analyze employee demographics, workforce distribution, attrition, compensation, job roles, performance, employee satisfaction, and work-life balance.
+<div align="center">
 
-The objective was to transform employee-level HR data into an interactive analytical report that allows users to explore workforce composition and identify patterns across departments, age groups, job roles, salary ranges, education fields, and employee experience indicators.
+# 📊 HR Analytics Dashboard
+### Employee Attrition & Workforce Insights
 
-Rather than focusing only on dashboard aesthetics, the project follows a complete analytics workflow:
+**Turning employee data into actionable HR insights with Microsoft Power BI**
 
-Raw HR Data → Data Preparation → Data Modeling → DAX → Visualization → Workforce Insights
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Power%20Query-Data%20Preparation-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Power Query">
+  <img src="https://img.shields.io/badge/DAX-Analytics-5C2D91?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/HR-Analytics-0A7EA4?style=for-the-badge" alt="HR Analytics">
+</p>
 
-🎯 Business Problem
-Human Resources teams need more than employee counts to understand their workforce.
+[Overview](#-project-overview) ·
+[Dashboard](#-dashboard-preview) ·
+[Insights](#-key-dashboard-metrics) ·
+[Workflow](#-project-workflow) ·
+[Run the project](#-how-to-use)
 
-A useful HR analytics solution should help answer questions such as:
+</div>
 
-How large is the current workforce?
-What proportion of employees have left the organization?
-How is the workforce distributed across departments?
-Which age groups represent the largest portion of employees?
-What job roles have the highest employee counts?
-How is compensation distributed across salary slabs?
-How does workforce composition vary by gender?
-What education fields are most common?
-How do job satisfaction, environment satisfaction, and work-life balance vary by department?
-How does performance rating differ across departments?
-This dashboard brings these dimensions together into a single interactive Power BI report.
+---
 
-📊 Dashboard Overview
-The report is organized into three main analytical sections:
+## 📌 Project Overview
 
-1. Executive Overview
-Provides a high-level snapshot of the workforce through key KPIs and demographic/organizational breakdowns.
+The **HR Analytics Dashboard** is an interactive Power BI report designed to explore employee attrition, workforce demographics, department distribution, compensation, job roles, performance, employee satisfaction, and work-life balance.
 
-Key metrics include:
+The dashboard transforms employee-level HR data into a set of visual reports that help users understand workforce composition and explore patterns across key HR dimensions.
 
-Total Employees
-Attrition Rate
-Average Monthly Income
-Average Tenure
-Average Age
-Employee distribution by gender
-Employee distribution by age group
-Employee distribution by department
-Attrition by department
-Monthly income by department
-Executive Overview
+The project follows an end-to-end analytics workflow:
 
-2. Workforce Analysis
-Focuses on the composition and structure of the organization's workforce.
+**Raw HR Data → Data Preparation → Data Modeling → DAX Measures → Interactive Visualizations → Workforce Insights**
 
-Analysis includes:
+## 🎯 Business Problem
 
-Department distribution
-Education field distribution
-Salary slab distribution
-Job role distribution
-Gender-based employee counts
-Marital status distribution
-Average age
-Average job level
-Workforce Analysis
+HR teams need clear, accessible information to understand their workforce and identify areas that may require further investigation.
 
-3. Performance & Employee Experience
-Examines workforce performance and employee experience indicators.
+This dashboard is designed to help answer questions such as:
 
-The analysis includes:
+- How many employees are represented in the workforce?
+- What is the overall attrition rate?
+- How are employees distributed across departments and job roles?
+- Which age groups make up the largest share of the workforce?
+- How is monthly income distributed across salary bands?
+- How do job satisfaction and work-life balance vary by department?
+- How do performance ratings compare across departments?
 
-Average performance rating by department
-Average job satisfaction by department
-Average satisfaction across departments
-Job satisfaction
-Environment satisfaction
-Work-life balance
-Overall performance rating
-Overall work-life balance
-Performance & Employee Experience
+## 📊 Dashboard Preview
 
-🔢 Key Dashboard Metrics
-The completed dashboard reports approximately:
+The report is organized into three analytical sections.
 
-KPI	Value
-Total Employees	1.47K
-Attrition Rate	16.1%
-Average Monthly Income	6.50K
-Average Tenure	7.01 years
-Average Age	37
-Average Job Level	2
-Average Performance Rating	3.15
-Average Work-Life Balance	2.76
-Average Environment Satisfaction	2.72
-Average Job Satisfaction	2.68
-These figures represent the data contained in the completed Power BI report.
+### 1. Executive Overview
 
-👥 Workforce Composition
-The dashboard provides several perspectives for understanding workforce composition.
+A high-level view of workforce composition and key HR indicators.
 
-Department Distribution
-Employees are distributed across:
+**Key areas:**
+- Total employees
+- Attrition rate
+- Average monthly income
+- Average tenure and age
+- Employee distribution by gender and age group
+- Department-level employee counts
+- Attrition by department
+- Monthly income by department
 
-Research & Development
-Sales
-Human Resources
-The dashboard contains 961 employees in Research & Development, 446 in Sales, and 63 in Human Resources.
+![Executive Overview](screenshots/ececutive_overview.png)
 
-Age Distribution
-Employees are grouped into age categories:
+### 2. Workforce Analysis
 
-18–25
-26–35
-36–45
-46–55
-55+
-The largest displayed age group is 26–35, with 606 employees.
+Explores the structure and demographics of the organization.
 
-Gender Distribution
-The dashboard provides a gender breakdown of the workforce, with approximately:
+**Key areas:**
+- Department distribution
+- Education field distribution
+- Salary slab distribution
+- Job role distribution
+- Gender and marital status
+- Age groups
+- Job level
 
-60% Male
-40% Female
-It also reports 882 male employees and 588 female employees.
-💼 Compensation & Job Structure
-The dashboard examines compensation and organizational roles through:
+![Workforce Analysis](screenshots/workforce_analysis.png)
 
-Salary slab distribution
-Monthly income by department
-Job role distribution
-Job level
-Department-level workforce composition
-Salary slabs displayed in the report include:
+### 3. Performance & Employee Experience
 
-Salary Slab	Employees
-Up to 5K	749
-5K–10K	440
-10K–15K	148
-15K+	133
-The report also breaks down employee counts across roles such as Sales Executive, Research Scientist, Laboratory Technician, Manufacturing Director, Healthcare Representative, Manager, and other job roles.
+Examines employee experience indicators and performance across departments.
 
-🎓 Education & Workforce Demographics
-The Workforce section provides additional demographic analysis through:
+**Key areas:**
+- Average performance rating by department
+- Job satisfaction
+- Environment satisfaction
+- Work-life balance
+- Department-level comparisons
 
-Education field
-Gender
-Age
-Marital status
-Job level
-Job role
-Department
-The education-field distribution includes categories such as Life Sciences, Medical, Marketing, Technical Degree, and other fields.
+![Performance & Employee Experience](screenshots/performance.png)
 
-Marital status is also analyzed across:
+> **Screenshot note:** The image paths above use the filenames listed in the reference project structure. If your repository uses different filenames, update the paths to match your `screenshots/` folder.
 
-Married
-Single
-Divorced
-with the dashboard displaying the corresponding workforce proportions.
+## 🔢 Key Dashboard Metrics
 
-📈 Performance & Employee Experience
-The Performance section examines multiple employee-experience indicators together rather than relying on a single satisfaction metric.
+The completed report presents the following headline indicators:
 
-Department-Level Performance
-Average performance ratings displayed in the dashboard are:
+| KPI | Dashboard value |
+|---|---:|
+| Total Employees | 1.47K |
+| Attrition Rate | 16.1% |
+| Average Monthly Income | 6.50K |
+| Average Tenure | 7.01 years |
+| Average Age | 37 |
+| Average Job Level | 2 |
+| Average Performance Rating | 3.15 |
+| Average Work-Life Balance | 2.76 |
+| Average Environment Satisfaction | 2.72 |
+| Average Job Satisfaction | 2.68 |
 
-Department	Average Performance Rating
-Research & Development	3.16
-Human Resources	3.14
-Sales	3.14
-Department-Level Satisfaction
-The dashboard compares:
+*Values are reported as displayed in the referenced dashboard. Average satisfaction and rating figures use the scale represented in the source report.*
 
-Job Satisfaction
-Environment Satisfaction
-Work-Life Balance
-across departments.
+## 👥 Workforce Demographics
 
-Department	Job Satisfaction	Environment Satisfaction	Work-Life Balance
-Research & Development	2.73	2.74	2.73
-Sales	2.75	2.68	2.82
-Human Resources	2.60	2.68	2.92
-🧹 Data Preparation
-The project uses employee-level HR data containing demographic, organizational, compensation, satisfaction, performance, and tenure-related attributes.
+### Department distribution
 
-The dataset schema includes fields such as:
+| Department | Employees |
+|---|---:|
+| Research & Development | 961 |
+| Sales | 446 |
+| Human Resources | 63 |
 
-Employee ID
-Age
-Age Group
-Attrition
-Business Travel
-Department
-Distance From Home
-Education
-Education Field
-Gender
-Job Involvement
-Job Level
-Job Role
-Job Satisfaction
-Marital Status
-Monthly Income
-Salary Slab
-Overtime
-Performance Rating
-Relationship Satisfaction
-Stock Option Level
-Total Working Years
-Training Times Last Year
-Work-Life Balance
-Years at Company
-Years in Current Role
-Years Since Last Promotion
-Years With Current Manager
-🧮 DAX & Analytical Layer
-DAX was used to create analytical calculations and KPI values used throughout the dashboard.
+### Age distribution
 
-The report includes analytical calculations supporting areas such as:
+The dashboard groups employees into the following age bands:
 
-Employee counts
-Attrition rate
-Average monthly income
-Average age
-Average tenure
-Average job level
-Average performance rating
-Satisfaction metrics
-Department-level analysis
-Workforce distributions
-The Power BI report also contains an explicit Attrition Rate measure used by the overview dashboard.
+- 18–25
+- 26–35
+- 36–45
+- 46–55
+- 55+
 
-Detailed DAX documentation can be found in:
+The largest displayed age group is **26–35**, with **606 employees**.
 
-documentation/dax_measures.md
+### Gender distribution
 
-🏗️ Data Model
-The Power BI report uses a single primary analytical table:
+The report shows the following workforce split:
 
-HR_Analytics
-The table contains the employee-level records and associated demographic, organizational, compensation, performance, and satisfaction attributes used throughout the report.
+- Male: 882 employees (approximately 60%)
+- Female: 588 employees (approximately 40%)
 
-Conceptually:
+## 💼 Compensation & Job Structure
 
-                    HR_Analytics
-                         │
-        ┌────────────────┼────────────────┐
-        │                │                │
-   Demographics     Employment       Compensation
-        │                │                │
-        ├─ Age           ├─ Department    ├─ Monthly Income
-        ├─ Gender        ├─ Job Role      ├─ Salary Slab
-        ├─ Education     ├─ Job Level     └─ Overtime
-        └─ Marital       └─ Tenure
-           Status
-                         │
-                         ▼
-                  Employee Experience
-                         │
-              ┌──────────┼──────────┐
-              │          │          │
-          Job Sat.   Environment   Work-Life
-                       Sat.         Balance
-This structure keeps the analysis centered on employee-level records and allows the report to slice the workforce across multiple HR dimensions.
+The dashboard explores compensation and role distribution through monthly income, salary slabs, job roles, and job levels.
 
-📊 Dashboard Design
-The report uses interactive Power BI visualizations including:
+### Salary slab distribution
 
-KPI cards
-Bar charts
-Column charts
-Donut/pie-style distribution visuals
-Department comparisons
-Distribution charts
-Matrix/table analysis
-Interactive report navigation
-🛠️ Tools & Technologies
-Technology	Purpose
-Power BI Desktop	Dashboard development and reporting
-Power Query	Data preparation and transformation
-DAX	Analytical calculations and KPIs
-CSV	Source HR dataset
-Data Modeling	Structuring employee-level analytical data
-Data Visualization	Workforce reporting and insight presentation
-🔄 End-to-End Workflow
-HR Employee Dataset
-        │
-        ▼
-Data Preparation
-        │
-        ▼
-Power BI Data Model
-        │
-        ▼
-DAX Measures & KPIs
-        │
-        ▼
-Interactive Visualizations
-        │
-        ▼
-HR Analytics Dashboard
-        │
-        ▼
-Workforce Insights
-📁 Repository Structure
+| Salary slab | Employees |
+|---|---:|
+| Up to 5K | 749 |
+| 5K–10K | 440 |
+| 10K–15K | 148 |
+| 15K+ | 133 |
+
+Job-role analysis includes roles such as Sales Executive, Research Scientist, Laboratory Technician, Manufacturing Director, Healthcare Representative, Manager, and other positions represented in the dataset.
+
+## 📈 Performance & Employee Experience
+
+The report compares performance and employee-experience indicators across departments.
+
+### Average performance rating
+
+| Department | Average performance rating |
+|---|---:|
+| Research & Development | 3.16 |
+| Human Resources | 3.14 |
+| Sales | 3.14 |
+
+### Satisfaction and work-life balance
+
+| Department | Job satisfaction | Environment satisfaction | Work-life balance |
+|---|---:|---:|---:|
+| Research & Development | 2.73 | 2.74 | 2.73 |
+| Sales | 2.75 | 2.68 | 2.82 |
+| Human Resources | 2.60 | 2.68 | 2.92 |
+
+These comparisons help explore how employee experience indicators differ across departments. They should be interpreted as descriptive patterns, not proof that one factor causes attrition or performance differences.
+
+## 🧹 Data Preparation
+
+The project uses employee-level HR data with demographic, employment, compensation, performance, and satisfaction attributes.
+
+The source data includes fields such as:
+
+- Employee ID and Age
+- Attrition and Business Travel
+- Department and Job Role
+- Education and Education Field
+- Gender and Marital Status
+- Job Level and Monthly Income
+- Salary Slab and Overtime
+- Job Involvement and Job Satisfaction
+- Environment Satisfaction and Work-Life Balance
+- Performance Rating
+- Total Working Years and Years at Company
+- Years in Current Role
+- Years Since Last Promotion
+- Years With Current Manager
+
+The Power Query preparation stage is documented with a screenshot:
+
+![Power Query Data Preparation](screenshots/power_query.png)
+
+## 🧮 DAX & Analytical Measures
+
+DAX is used to calculate and present the key indicators in the report, including:
+
+- Employee count
+- Attrition rate
+- Average monthly income
+- Average age
+- Average tenure
+- Average job level
+- Average performance rating
+- Average satisfaction indicators
+- Department-level comparisons
+
+The dashboard uses these calculations to support KPI cards, department comparisons, and workforce distribution visuals.
+
+If available in your repository, add the detailed measure definitions to `documentation/dax_measures.md`.
+
+## 🏗️ Data Model
+
+The report is centered on the employee-level `HR_Analytics` table. Its columns support several analytical perspectives:
+
+```text
+                         HR_Analytics
+                              |
+          +-------------------+-------------------+
+          |                   |                   |
+     Demographics          Employment        Compensation
+          |                   |                   |
+       Age                 Department        Monthly Income
+       Gender              Job Role          Salary Slab
+       Education           Job Level         Overtime
+       Marital Status      Tenure
+                              |
+                              v
+                    Employee Experience
+                              |
+              +---------------+---------------+
+              |               |               |
+          Job Satisfaction  Environment   Work-Life Balance
+                            Satisfaction
+```
+
+This is a conceptual view of the analytical dimensions represented in the report, not a claim that the PBIX contains a multi-table star schema.
+
+## 📊 Visualizations & Interactivity
+
+The Power BI report uses visual elements to make workforce patterns easier to explore, including:
+
+- KPI cards
+- Bar and column charts
+- Category distribution charts
+- Department comparisons
+- Tables and matrix-style analysis
+- Interactive report navigation and filtering
+
+## 🔄 Project Workflow
+
+```mermaid
+flowchart TD
+    A["HR Employee Dataset"] --> B["Data Preparation in Power Query"]
+    B --> C["Power BI Data Model"]
+    C --> D["DAX Measures and KPIs"]
+    D --> E["Interactive Dashboard Pages"]
+    E --> F["Workforce and Attrition Analysis"]
+    F --> G["HR Insights"]
+```
+
+## 🛠️ Tools & Technologies
+
+| Tool / Technology | Purpose |
+|---|---|
+| Microsoft Power BI Desktop | Dashboard development and reporting |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures, KPIs, and analytical calculations |
+| CSV | Source data format |
+| Data modeling | Organizing employee-level analytical data |
+| Data visualization | Communicating workforce patterns |
+
+## 📁 Repository Structure
+
+The reference repository is organized as follows. Keep the names aligned with the files actually committed to your own repository.
+
+```text
 HR-Analytics-PowerBI-Dashboard/
-│
-├── README.md
 │
 ├── data/
 │   └── HR_Analytive.csv
+│
+├── documentation/
+│   ├── data_preparation.md
+│   ├── data_model.md
+│   └── dax_measures.md
 │
 ├── powerbi/
 │   └── HR_Analytics_Dashboard.pbix
@@ -318,86 +312,94 @@ HR-Analytics-PowerBI-Dashboard/
 │   ├── performance.png
 │   └── power_query.png
 │
-├── documentation/
-│   ├── data_preparation.md
-│   ├── data_model.md
-│   └── dax_measures.md
-▶️ How to Use
-1. Clone the repository
-git clone https://github.com/maw-khan/HR-Analytics-PowerBI-Dashboard.git
-2. Open the Power BI file
-Navigate to:
+├── LICENSE
+└── README.md
+```
 
+## ▶️ How to Use
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```
+
+### 2. Open the project
+
+Open the repository folder and locate the Power BI report:
+
+```text
 powerbi/HR_Analytics_Dashboard.pbix
-and open it using Power BI Desktop.
+```
 
-3. Review the report
-Navigate through:
+### 3. Open in Power BI Desktop
 
-Overview
-Workforce
-Performance
-to explore the interactive analysis.
+Open the `.pbix` file using Microsoft Power BI Desktop.
 
-💡 Key Analytical Areas
-This project demonstrates practical experience across several areas of HR analytics:
+### 4. Check the data source
 
-Workforce Analytics
-Workforce size
-Department composition
-Age distribution
-Gender distribution
-Job role distribution
-Attrition Analytics
-Overall attrition rate
-Attrition across departments
-Workforce characteristics associated with the attrition analysis
-Compensation Analytics
-Monthly income
-Salary slab distribution
-Department-level income analysis
-Employee Experience
-Job satisfaction
-Environment satisfaction
-Work-life balance
-Relationship satisfaction
-Performance Analytics
-Performance rating
-Department-level performance comparison
-Job-level workforce analysis
-🎯 Skills Demonstrated
-This project demonstrates practical application of:
+If Power BI asks for the source file location, update the data source path to the CSV file included in the repository:
 
-Power BI
-Power Query
-DAX
-Data cleaning
-Data transformation
-Data modeling
-KPI development
-Workforce analytics
-HR analytics
-Data visualization
-Dashboard design
-Business-oriented reporting
-Analytical storytelling
-🔐 Data & Privacy
-The project uses employee-level HR data containing demographic and employment-related attributes.
+```text
+data/HR_Analytive.csv
+```
 
-The repository is intended for portfolio and educational purposes.
+### 5. Explore the dashboard
 
-🚀 Project Status
-Completed
+Navigate through the report pages:
 
-The Power BI dashboard, analytical views, and supporting documentation represent the completed version of the project.
+1. Executive Overview
+2. Workforce Analysis
+3. Performance & Employee Experience
 
-📌 Project Takeaway
-The main objective of this project was to move beyond individual Power BI features and practice an end-to-end analytics workflow.
+Use the available report filters and visual interactions to explore the workforce data.
 
-The project combines:
+## 💡 Key Analytical Areas
 
-Data → Transformation → Modeling → DAX → Visualization → Analysis
+| Analytical area | What it explores |
+|---|---|
+| Workforce analytics | Employee counts, demographics, departments, and job roles |
+| Attrition analytics | Overall attrition and department-level patterns |
+| Compensation analytics | Monthly income and salary slab distribution |
+| Performance analytics | Performance ratings and department comparisons |
+| Employee experience | Job, environment, and work-life satisfaction |
 
-into one HR analytics solution.
+## 🎓 Skills Demonstrated
 
-It strengthened practical skills in translating employee-level data into structured dashboards that can be explored through multiple business dimensions.
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data cleaning and transformation
+- Data modeling
+- KPI development
+- HR and workforce analytics
+- Attrition analysis
+- Data visualization
+- Dashboard design
+- Business-oriented reporting
+- Analytical storytelling
+
+## 🔐 Data & Privacy
+
+This project is intended for educational and portfolio demonstration. Review the source dataset and its license or usage terms before redistributing the data. Avoid publishing real employee personal information.
+
+## 📌 Project Takeaway
+
+This project demonstrates how employee-level data can be transformed into an interactive HR analytics report. By combining data preparation, modeling, DAX calculations, and visualization, the dashboard provides multiple ways to explore workforce composition, attrition, compensation, performance, and employee experience.
+
+---
+
+## 👤 Author
+
+**Muhammad Ahsan**
+
+- GitHub: [Your GitHub profile](https://github.com/YOUR-USERNAME)
+- Project: [HR Analytics Power BI Dashboard](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY)
+
+> Replace the GitHub placeholders above with your actual repository and profile links before publishing.
+
+<div align="center">
+
+**Built with Microsoft Power BI · Power Query · DAX**
+
+</div>
