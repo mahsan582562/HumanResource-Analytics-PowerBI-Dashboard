@@ -64,7 +64,7 @@ A high-level view of workforce composition and key HR indicators.
 - Attrition by department
 - Monthly income by department
 
-![Executive Overview](executive_overview (1).png)
+![Executive Overview](https://raw.githubusercontent.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard/main/executive_overview%20%281%29.png)
 
 ### 2. Workforce Analysis
 
@@ -79,7 +79,7 @@ Explores the structure and demographics of the organization.
 - Age groups
 - Job level
 
-![Workforce Analysis](screenshots/workforce_analysis.png)
+![Workforce Analysis](https://raw.githubusercontent.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard/main/workforce_analysis.png)
 
 ### 3. Performance & Employee Experience
 
@@ -92,9 +92,7 @@ Examines employee experience indicators and performance across departments.
 - Work-life balance
 - Department-level comparisons
 
-![Performance & Employee Experience](screenshots/performance.png)
-
-> **Screenshot note:** The image paths above use the filenames listed in the reference project structure. If your repository uses different filenames, update the paths to match your `screenshots/` folder.
+![Performance & Employee Experience](https://raw.githubusercontent.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard/main/performance.png)
 
 ## 🔢 Key Dashboard Metrics
 
@@ -204,7 +202,7 @@ The source data includes fields such as:
 
 The Power Query preparation stage is documented with a screenshot:
 
-![Power Query Data Preparation](screenshots/power_query.png)
+![Power Query Data Preparation](https://raw.githubusercontent.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard/main/power_query.png)
 
 ## 🧮 DAX & Analytical Measures
 
@@ -290,30 +288,13 @@ flowchart TD
 The reference repository is organized as follows. Keep the names aligned with the files actually committed to your own repository.
 
 ```text
-HR-Analytics-PowerBI-Dashboard/
+HumanResource-Analytics-PowerBI-Dashboard/
 │
-├── data/
-│   └── HR_Analytive.csv
-│
-├── documentation/
-│   ├── data_preparation.md
-│   ├── data_model.md
-│   └── dax_measures.md
-│
-├── powerbi/
-│   └── HR_Analytics_Dashboard.pbix
-│
-├── report/
-│   └── HR_Analytics_Dashboard.pdf
-│
-├── screenshots/
-│   ├── ececutive_overview.png
-│   ├── workforce_analysis.png
-│   ├── performance.png
-│   └── power_query.png
-│
-├── LICENSE
-└── README.md
+├── README.md
+├── executive_overview (1).png
+├── workforce_analysis.png
+├── performance.png
+└── power_query.png
 ```
 
 ## ▶️ How to Use
@@ -321,7 +302,7 @@ HR-Analytics-PowerBI-Dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard.git
 ```
 
 ### 2. Open the project
@@ -393,10 +374,8 @@ This project demonstrates how employee-level data can be transformed into an int
 
 **Muhammad Ahsan**
 
-- GitHub: [Your GitHub profile](https://github.com/YOUR-USERNAME)
-- Project: [HR Analytics Power BI Dashboard](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY)
-
-> Replace the GitHub placeholders above with your actual repository and profile links before publishing.
+- GitHub: [@mahsan582562](https://github.com/mahsan582562)
+- Project: [HumanResource Analytics Power BI Dashboard](https://github.com/mahsan582562/HumanResource-Analytics-PowerBI-Dashboard)
 
 <div align="center">
 
